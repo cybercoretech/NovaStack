@@ -140,7 +140,7 @@ site/tools/build.sh /tmp/novastack-site && python3 -m http.server -d /tmp/novast
 
 ## 🗺️ Status
 
-NovaStack is early (v0.2.0; see the [changelog](CHANGELOG.md)). Not there yet: OpenTelemetry trace export, gRPC and WebSocket authentication, and a `novastack upgrade` path for existing projects.
+NovaStack is early (v0.2.1; see the [changelog](CHANGELOG.md)). Not there yet: OpenTelemetry trace export, gRPC and WebSocket authentication, and a `novastack upgrade` path for existing projects.
 
 ## 📜 License
 
