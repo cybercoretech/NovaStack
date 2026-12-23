@@ -1,6 +1,8 @@
 # ── Stage 1: Dependency Chef & Builder ──────────────────────────────
 FROM rust:{{ rust_version }}-slim-bookworm AS chef
-RUN cargo install cargo-chef --locked
+# Pinned: an unpinned install takes the newest cargo-chef, whose dependencies
+# can need a newer Rust than this image (0.1.79 needs 1.91).
+RUN cargo install cargo-chef --locked --version 0.1.78
 WORKDIR /app
 
 FROM chef AS planner
